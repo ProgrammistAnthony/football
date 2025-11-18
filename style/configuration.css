@@ -1,0 +1,130 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Raleway', sans-serif;
+    font-variant-numeric: lining-nums tabular-nums;
+    /* outline: 1px solid red; */
+}
+
+:root {
+    --font-main: 'Fira Sans', sans-serif;
+    --font-alt: 'Inter', sans-serif;
+  }
+  
+
+body {
+    background-color: #fff;
+}
+
+a,
+li {
+    text-decoration: none;
+    list-style-type: none;
+}
+
+a:hover,
+button:hover {
+    cursor: pointer;
+}
+
+.container {
+    max-width: 1800px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+
+h1,
+h2{
+    font-family: var(--font-main);
+    font-weight: 700;
+    color: #fff;
+    text-transform: uppercase;
+    line-height: 100%;
+    font-size: 52px;
+}
+h3 {
+    font-family: var(--font-alt);
+    font-weight: 700;
+    font-size: 36px;
+    text-transform: uppercase;
+    line-height: 100%;
+    color: #000;
+    max-width: 640px;
+}
+h4{
+    font-family: var(--font-main);
+    font-weight: 500;
+    font-size: 22px;
+    text-transform: uppercase;
+    line-height: 120%;
+    color: #000;
+}
+
+p {
+    font-family: var(--font-alt);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 120%;
+    color: #000;
+    font-style: normal;
+    max-width: 640px;
+}
+
+a {
+    cursor: pointer;
+    font-family: var(--font-alt);
+}
+
+/* === КНОПКИ === */
+button {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 120%;
+    color: #000; 
+    padding: 17.5px 43px;
+    border: none;
+    background-color: #D6C58B;
+    font-family: var(--font-main);
+}
+
+button:hover {
+    
+}
+
+button:active {
+    box-shadow: 3px 3px 3px #504f4f;
+    transform: scale(0.97);
+}
+
+
+.d-block {
+    display: none;
+}
+
+
+/* @media (max-width: 1378px) {
+    .container {
+        max-width: 1240px;
+    }
+} */
+
+@media (max-width: 600px) {
+    h1, h2{
+        font-size: 26px;
+    }
+    h3 {
+        font-size: 22px;
+    }
+    h3{
+        font-size: 18px;
+    }
+    h4{
+        font-size: 16px;
+    }
+    p {
+        font-size: 14px;
+    }
+}

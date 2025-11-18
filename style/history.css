@@ -1,0 +1,106 @@
+.history {
+    margin-bottom: 80px;
+}
+.history_title {
+    background-color: #458187;
+    padding: 28px 120px 24px;
+}
+.history_content {
+    display: flex;
+    flex-direction: column;
+}
+.history_content h3 {
+    margin-bottom: 30px;
+}
+.history_content_top {
+    display: flex;
+    gap: clamp(10px, 2vw, 174px);
+}
+.history_content_top-left {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+    margin-top: 79px;
+    padding-left: 80px;
+}
+
+.history_content_top-right {
+    margin-top: 19px;
+}
+.history_content_top-right img, 
+.history_content_mid-left img,
+.history_content_bot-right img {
+    object-fit: contain;
+    width: 100%;
+}
+.history_content_mid {
+    display: flex;
+    margin-top: 40px;
+    gap: clamp(10px, 2vw, 98px);
+}
+.history_content_mid-left {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.history_content_mid-right {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.history_content_bot {
+    margin-top: 40px;
+    display: flex;
+    gap: clamp(10px, 2vw, 115px);
+}
+.history_content_bot-left {
+    display: flex;
+    flex-direction: column;
+    gap: 70px;
+}
+.history_content_bot-right {
+}
+.history_content_top-left, 
+.history_content_top-right,
+.history_content_mid-left,
+.history_content_mid-right,
+.history_content_bot-left,
+.history_content_bot-right{
+    flex: 1 1 0;   
+    min-width: 0;  
+    box-sizing: border-box;
+}
+.history_content_bot-left,
+.history_content_mid-right{
+        padding-left: 80px;
+    }
+
+@media (max-width: 1300px) {
+    .history_content_top,
+    .history_content_mid,
+    .history_content_bot{
+        flex-direction: column;
+    }
+    .history_content_mid,
+    .history_content_bot{
+        flex-direction: column-reverse;
+    }
+    
+}
+@media (max-width: 800px) {
+    .history_content_top-left,
+    .history_content_bot-left,
+    .history_content_mid-right{
+        padding-left: 0px;
+    }
+    .history_title {
+        padding-inline: 60px;
+    }
+    .history_content_top-left,
+    .history_content_mid-right{
+        gap: 35px;
+    }
+    .footzal_content_right-mid {
+        margin-top: 0px;
+    }
+}

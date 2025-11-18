@@ -1,0 +1,41 @@
+.translation {
+    margin-bottom: 80px;
+}
+.translation_title {
+    background-color: #021730;
+    padding: 28px 120px 24px;
+}
+.translation_content {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+    width: 100%;
+    padding: 55px 20px 83px;
+    justify-content: center;
+    align-items: center;
+    background-color: #15579F;
+}
+.translation_content p{
+    font-weight: 500;
+    color: #fff;
+    max-width: 870px;
+    width: 100%;
+}
+.translation_content-video {
+    position: relative;
+    max-width: 870px;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+}
+.translation_content-video iframe {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+}
+
+@media (max-width: 800px) {
+    .translation_title{
+        padding-inline: 60px;
+    }
+}

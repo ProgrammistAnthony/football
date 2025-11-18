@@ -1,0 +1,81 @@
+.header {
+    padding: 41px 120px 40px;
+    background-color: #08050C;
+
+}
+.header_content {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+.header_content nav ul {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.header_content nav {
+    display: flex;
+    align-items: center;
+}
+.header_content nav ul li a {
+    font-weight: 500;
+    font-family: var(--font-main);
+    font-size: 24px;text-transform: uppercase;
+    text-decoration: none;
+    line-height: 120%;
+    color: #fff;
+    cursor: pointer;
+    display: block;
+    white-space: nowrap;
+}
+.header_content nav ul li a:hover{
+    text-decoration: underline;
+}
+.header_btn {
+    font-weight: 500;
+    font-size: 15px;
+    font-family: var(--font-main);
+    line-height: 120%;
+    text-transform: uppercase;
+    padding: 12px 15px;
+    color: #655F5A;
+    background-color: #fff;
+    border-radius: 26px;
+    position: relative;
+    overflow: hidden;
+    min-width: 104px;
+}
+.header_btn span {
+    margin-left: 21px;
+}
+.header_btn::after {
+    content: var(--lang-text, "Рус");
+    position: absolute;
+    width: 56px;
+    height: 42px;
+    border-radius: 26px;
+    background-color: #D6C58B;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #000;
+    transition: transform 0.3s ease;
+}
+.header_btn.active::after {
+    transform: translateX(52px); 
+}
+
+@media (max-width: 1100px) {
+    .header_content nav ul li a {
+        font-size: 18px;
+    }
+    .header_content {
+    gap: 20px;
+    flex-wrap: wrap;
+}
+}
+
+@media (max-width: 625px){
+
+}

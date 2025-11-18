@@ -1,0 +1,161 @@
+/* Inter Thin (100) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter ExtraLight (200) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter Light (300) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter Regular (400) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter Medium (500) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter SemiBold (600) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter Bold (700) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter ExtraBold (800) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Inter Black (900) */
+@font-face {
+  font-family: 'Inter';
+  src: url('/font/Inter-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+/* Fira Sans Thin (100) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-Thin.woff2') format('woff2');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans ExtraLight (200) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-ExtraLight.woff2') format('woff2');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans Light (300) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-Light.woff2') format('woff2');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans Regular (400) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans Medium (500) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans SemiBold (600) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-SemiBold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans Bold (700) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans ExtraBold (800) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Fira Sans Black (900) */
+@font-face {
+  font-family: 'Fira Sans';
+  src: url('/font/FiraSans-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
